@@ -1,5 +1,5 @@
 # Electricity Bill System
-
+helped us by claude ai
 Web Application Development (PHP & MySQL) group project
 Class CA23s, Faculty of Computer Science & IT, Jamhuriya University of Science & Technology
 
